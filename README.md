@@ -123,14 +123,14 @@ Ganti ⬜ dengan ✅ (lulus) atau ❌ (gagal) sesuai hasil uji.
 
 | No | Skenario | Hasil yang Diharapkan | Status |
 |---|---|---|---|
-| 1 | Buka aplikasi pertama kali | Meminta izin kamera dan lokasi saja (tanpa mikrofon/audio) | ⬜ |
-| 2 | Lihat pratinjau kamera | Stempel jam, alamat, koordinat, dan cuaca tampil | ⬜ |
-| 3 | Ambil foto dan tambah catatan | Catatan muncul di stempel pada foto | ⬜ |
-| 4 | Simpan ke galeri | Foto tersimpan langsung ke galeri beserta stempelnya | ⬜ |
-| 5 | Flash dan zoom | Mode flash berganti dan zoom 1x/2x/3x berfungsi | ⬜ |
-| 6 | Ganti kamera depan/belakang | Kamera berpindah dengan benar | ⬜ |
-| 7 | Riwayat foto | Foto tampil di riwayat dan masih ada setelah aplikasi dibuka ulang | ⬜ |
-| 8 | Internet dimatikan | Aplikasi tidak crash, cuaca menampilkan "tidak tersedia" | ⬜ |
+| 1 | Buka aplikasi pertama kali | Meminta izin kamera dan lokasi saja (tanpa mikrofon/audio) | ✅ |
+| 2 | Lihat pratinjau kamera | Stempel jam, alamat, koordinat, dan cuaca tampil | ✅ |
+| 3 | Ambil foto dan tambah catatan | Catatan muncul di stempel pada foto | ✅ |
+| 4 | Simpan ke galeri | Foto tersimpan langsung ke galeri beserta stempelnya | ✅ |
+| 5 | Flash dan zoom | Mode flash berganti dan zoom 1x/2x/3x berfungsi | ✅ |
+| 6 | Ganti kamera depan/belakang | Kamera berpindah dengan benar | ✅ |
+| 7 | Riwayat foto | Foto tampil di riwayat dan masih ada setelah aplikasi dibuka ulang | ✅ |
+| 8 | Internet dimatikan | Aplikasi tidak crash, cuaca menampilkan "tidak tersedia" | ✅ |
 
 **Ringkasan:** 8 skenario, _isi_ lulus, _isi_ gagal.
 
